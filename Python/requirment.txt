@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pandas
+numpy
+pydantic
+tensorflow
+transformers
+sentence-transformers
+blockfrost-python
+pycoingecko
+websockets
